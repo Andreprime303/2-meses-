@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2 meses de nós ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CORAÇÕES -->
+    <div class="hearts"></div>
+
+    <!-- MÚSICA -->
+    <audio id="musica" loop>
+    <source src="img/Diego Luna - Te amo y más (Sub. Español) - nandita (youtube).mp3" type="audio/mpeg">
+</audio>
+
+
+    <!-- ========================= -->
+    <!-- TELA INICIAL -->
+    <!-- ========================= -->
+
+    <section id="inicio" class="tela ativa">
+
+        <div class="conteudo-inicio">
+
+            <div class="sorvete">
+                <div class="bola bola1"></div>
+                <div class="bola bola2"></div>
+                <div class="bola bola3"></div>
+                <div class="casquinha"></div>
+            </div>
+
+            <p class="pequeno">Uma pequena surpresa para você...</p>
+
+            <h1>2 meses<br>de nós ❤️</h1>
+
+            <p class="subtitulo">
+                Bodas de Sorvete 🍦
+            </p>
+
+            <button onclick="comecar()">
+                Abrir nossa história
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- HISTÓRIA -->
+    <!-- ========================= -->
+
+    <section id="historia" class="tela">
+
+        <div class="container">
+
+            <span class="numero">01</span>
+
+            <h2>Como tudo começou...</h2>
+
+            <p class="texto">
+               Quem diria que uma amizade iria se transformar
+    em uma das partes mais especiais dos meus dias?
+            </p>
+
+            <div class="foto-card">
+                <img src="img/WhatsApp Image 2026-08-19 at 23.21.03.jpeg" alt="Nossa foto">
+            </div>
+
+            <p class="texto">
+                E, sem perceber, aquela pessoa que fazia parte
+                dos meus dias começou a se tornar alguém especial.
+            </p>
+
+            <button onclick="proximaTela('momentos')">
+                Continuar ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- MOMENTOS -->
+    <!-- ========================= -->
+
+    <section id="momentos" class="tela">
+
+        <div class="container">
+
+            <span class="numero">02</span>
+
+            <h2>Alguns dos nossos momentos</h2>
+
+            <p class="texto">
+                Dois meses podem parecer pouco...
+                mas já cabem muitas lembranças.
+            </p>
+
+            <div class="galeria">
+
+                <div class="foto">
+                    <img src="img/img 3.jpg" alt="Momento 1">
+                    <span>Um momento nosso ❤️</span>
+                </div>
+
+                <div class="foto">
+                    <img src="img/img 2.jpg" alt="Momento 2">
+                    <span>Mais uma memória</span>
+                </div>
+
+               <video autoplay muted loop playsinline>
+    <source src="img/WhatsApp Video 2026-08-19 at 23.28.31.mp4" type="video/mp4">
+</video>
+
+            </div>
+
+            <button onclick="proximaTela('quiz')">
+                Tenho uma pergunta... 👀
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- QUIZ -->
+    <!-- ========================= -->
+
+    <section id="quiz" class="tela">
+
+        <div class="container">
+
+            <span class="numero">03</span>
+
+            <h2>Será que você lembra? 👀</h2>
+
+            <div class="quiz-box">
+
+                <p id="pergunta">
+                    Qual é a nossa comemoração de 2 meses?
+                </p>
+
+                <div class="opcoes">
+
+                    <button onclick="responder(false)">
+                        Bodas de Chocolate 🍫
+                    </button>
+
+                    <button onclick="responder(true)">
+                        Bodas de Sorvete 🍦
+                    </button>
+
+                    <button onclick="responder(false)">
+                        Bodas de Morango 🍓
+                    </button>
+
+                    <button onclick="responder(false)">
+                        Bodas de Pipoca 🍿
+                    </button>
+
+                </div>
+
+                <p id="resultado"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SORVETE -->
+    <!-- ========================= -->
+
+    <section id="sorveteTela" class="tela">
+
+        <div class="container">
+
+            <span class="numero">04</span>
+
+            <h2>Nosso sorvete 🍦</h2>
+
+            <p class="texto">
+                Cada mês tem seu próprio sabor.
+            </p>
+
+            <div class="sorvete-grande">
+
+                <div class="bola-grande bola-mes2"
+                     onclick="mostrarMes(2)">
+                    <span>2</span>
+                </div>
+
+                <div class="bola-grande bola-mes1"
+                     onclick="mostrarMes(1)">
+                    <span>1</span>
+                </div>
+
+                <div class="casquinha-grande"></div>
+
+            </div>
+
+            <p class="clique">
+                Clique nas bolas 🍨
+            </p>
+
+            <div id="memoria" class="memoria"></div>
+
+            <button onclick="proximaTela('final')">
+                Última surpresa ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- FINAL -->
+    <!-- ========================= -->
+
+    <section id="final" class="tela">
+
+        <div class="final-container">
+
+            <p class="final-pequeno">
+                Isa...
+            </p>
+
+            <h2 id="fraseFinal">
+                Você sabe qual é a minha parte favorita desses últimos 2 meses?
+            </h2>
+
+            <button id="botaoFinal" onclick="mostrarSurpresa()">
+                Descobrir ❤️
+            </button>
+
+            <div id="surpresa" class="surpresa">
+
+                <div class="coracao-final">
+                    ❤️
+                </div>
+
+                <h1>
+                    Feliz 2 meses!
+                </h1>
+
+                <p>
+                    Entre todos os dias que passaram,
+                    você esteve em vários dos meus favoritos.
+                </p>
+
+                <p>
+                    Que esses dois meses sejam apenas
+                    o começo de muitos outros momentos,
+                    histórias e memórias juntos.
+                </p>
+
+                <strong>
+                    Com carinho ❤️
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,611 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    background: #fff0f5;
+    color: #4a2633;
+}
+
+
+/* ========================= */
+/* TELAS */
+/* ========================= */
+
+.tela {
+    position: fixed;
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    overflow-y: auto;
+
+    background:
+        radial-gradient(circle at top left, #ffdce8, transparent 35%),
+        radial-gradient(circle at bottom right, #ffe8c7, transparent 35%),
+        #fff4f7;
+
+    animation: aparecer 0.8s ease;
+}
+
+.tela.ativa {
+    display: flex;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========================= */
+/* CONTAINERS */
+/* ========================= */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+
+.conteudo-inicio {
+    text-align: center;
+}
+
+
+/* ========================= */
+/* TEXTOS */
+/* ========================= */
+
+.pequeno {
+    font-size: 14px;
+    color: #a05b70;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(55px, 10vw, 100px);
+    line-height: 0.9;
+    color: #9d3d5c;
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(40px, 7vw, 65px);
+    color: #9d3d5c;
+    margin-bottom: 20px;
+}
+
+.subtitulo {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #a05b70;
+}
+
+.texto {
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 16px;
+    color: #684451;
+}
+
+.numero {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #c56c87;
+    margin-bottom: 10px;
+}
+
+
+/* ========================= */
+/* BOTÕES */
+/* ========================= */
+
+button {
+    border: none;
+
+    padding: 14px 25px;
+
+    border-radius: 30px;
+
+    background: #a83f61;
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    margin-top: 25px;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(168, 63, 97, 0.2);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(168, 63, 97, 0.3);
+}
+
+
+/* ========================= */
+/* SORVETE INICIAL */
+/* ========================= */
+
+.sorvete {
+    width: 120px;
+    height: 190px;
+
+    margin: 0 auto 25px;
+
+    position: relative;
+}
+
+.bola {
+    position: absolute;
+
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+
+    left: 22px;
+
+    box-shadow:
+        inset -10px -10px 15px rgba(0,0,0,0.08);
+}
+
+.bola1 {
+    background: #ffb5c9;
+    top: 0;
+}
+
+.bola2 {
+    background: #ffe1a8;
+    top: 45px;
+}
+
+.bola3 {
+    background: #c9a7e8;
+    top: 90px;
+}
+
+.casquinha {
+    position: absolute;
+
+    top: 110px;
+    left: 30px;
+
+    width: 60px;
+    height: 80px;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #d99a58,
+            #d99a58 7px,
+            #edb976 7px,
+            #edb976 14px
+        );
+
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+
+/* ========================= */
+/* FOTOS */
+/* ========================= */
+
+.foto-card {
+    width: min(90%, 450px);
+    height: 300px;
+
+    margin: 25px auto;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(90, 30, 50, 0.2);
+
+    transform: rotate(-1deg);
+}
+
+.foto-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.galeria {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-top: 30px;
+}
+
+.foto {
+    background: white;
+
+    padding: 8px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 30px rgba(90, 30, 50, 0.12);
+
+    transform: rotate(var(--rotacao));
+
+    transition: 0.3s;
+}
+
+.foto:nth-child(1) {
+    --rotacao: -2deg;
+}
+
+.foto:nth-child(2) {
+    --rotacao: 2deg;
+}
+
+.foto:nth-child(3) {
+    --rotacao: -1deg;
+}
+
+.foto:hover {
+    transform: scale(1.04) rotate(0);
+}
+
+.foto img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.foto span {
+    display: block;
+
+    padding: 10px 4px;
+
+    font-size: 12px;
+}
+
+
+/* ========================= */
+/* QUIZ */
+/* ========================= */
+
+.quiz-box {
+    max-width: 600px;
+
+    margin: 30px auto;
+
+    background: rgba(255,255,255,0.75);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(90,30,50,0.1);
+}
+
+#pergunta {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.opcoes {
+    display: grid;
+    gap: 12px;
+}
+
+.opcoes button {
+    margin: 0;
+
+    background: white;
+
+    color: #71354b;
+
+    border: 1px solid #f0c3d0;
+
+    box-shadow: none;
+}
+
+.opcoes button:hover {
+    background: #fff0f5;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-weight: 600;
+    min-height: 25px;
+}
+
+
+/* ========================= */
+/* SORVETE GRANDE */
+/* ========================= */
+
+.sorvete-grande {
+    position: relative;
+
+    width: 200px;
+    height: 300px;
+
+    margin: 20px auto;
+}
+
+.bola-grande {
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    left: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+
+    color: #8d4056;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset -15px -15px 20px rgba(0,0,0,0.08),
+        0 10px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.bola-grande:hover {
+    transform: scale(1.08);
+}
+
+.bola-mes2 {
+    background: #ffd39e;
+    top: 0;
+}
+
+.bola-mes1 {
+    background: #ffb5c9;
+    top: 85px;
+}
+
+.casquinha-grande {
+    position: absolute;
+
+    width: 100px;
+    height: 140px;
+
+    top: 150px;
+    left: 50px;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #d99a58,
+            #d99a58 10px,
+            #efbd7c 10px,
+            #efbd7c 20px
+        );
+
+    clip-path:
+        polygon(0 0, 100% 0, 50% 100%);
+}
+
+.clique {
+    color: #a05b70;
+    font-size: 13px;
+}
+
+.memoria {
+    min-height: 30px;
+
+    margin: 15px auto;
+
+    max-width: 500px;
+
+    font-size: 15px;
+
+    color: #8d4056;
+}
+
+
+/* ========================= */
+/* FINAL */
+/* ========================= */
+
+.final-container {
+    width: 100%;
+    max-width: 700px;
+
+    text-align: center;
+}
+
+.final-pequeno {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 45px;
+
+    color: #a83f61;
+
+    margin-bottom: 25px;
+}
+
+.final-container h2 {
+    font-size: clamp(35px, 6vw, 60px);
+}
+
+.surpresa {
+    display: none;
+
+    margin-top: 35px;
+
+    animation:
+        aparecer 1s ease;
+}
+
+.surpresa.mostrar {
+    display: block;
+}
+
+.coracao-final {
+    font-size: 70px;
+
+    animation:
+        pulsar 1.2s infinite;
+}
+
+.surpresa h1 {
+    font-size: clamp(55px, 9vw, 90px);
+}
+
+.surpresa p {
+    max-width: 600px;
+
+    margin: 20px auto;
+
+    line-height: 1.8;
+
+    color: #684451;
+}
+
+.surpresa strong {
+    display: block;
+
+    margin-top: 30px;
+
+    color: #a83f61;
+}
+
+@keyframes pulsar {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* ========================= */
+/* CORAÇÕES FLUTUANDO */
+/* ========================= */
+
+.hearts {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 10;
+}
+
+.heart {
+    position: absolute;
+
+    bottom: -30px;
+
+    animation:
+        subir 5s linear forwards;
+
+    opacity: 0.7;
+}
+
+@keyframes subir {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* ========================= */
+/* CELULAR */
+/* ========================= */
+
+@media (max-width: 650px) {
+
+    .tela {
+        padding: 20px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .galeria .foto:last-child {
+        grid-column: span 2;
+
+        width: 50%;
+        margin: auto;
+    }
+
+    .quiz-box {
+        padding: 25px 18px;
+    }
+
+    .foto-card {
+        height: 250px;
+    }
+
+}
